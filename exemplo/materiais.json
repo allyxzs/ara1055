@@ -1,0 +1,32 @@
+{
+    "materials": [
+        {
+            "collected_kg": 4200,
+            "contamination": 6,
+            "material": "paper",
+            "recycled_kg": 3360,
+            "target_rate": 75
+        },
+        {
+            "collected_kg": 2800,
+            "contamination": 14,
+            "material": "plastic",
+            "recycled_kg": 1540,
+            "target_rate": 65
+        },
+        {
+            "collected_kg": 1900,
+            "contamination": 4,
+            "material": "glass",
+            "recycled_kg": 1615,
+            "target_rate": 80
+        },
+        {
+            "collected_kg": 1100,
+            "contamination": 3,
+            "material": "metal",
+            "recycled_kg": 990,
+            "target_rate": 85
+        }
+    ]
+}
